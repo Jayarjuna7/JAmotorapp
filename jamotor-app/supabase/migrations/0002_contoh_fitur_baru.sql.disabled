@@ -1,0 +1,4 @@
+-- Contoh migrasi untuk fitur baru. Hapus ".disabled" dari nama file agar ikut dijalankan.
+-- create table pelanggan(id uuid primary key default gen_random_uuid(), nama text not null, telp text);
+-- alter table pelanggan enable row level security;
+-- create policy pl_sel on pelanggan for select to authenticated using(my_role() is not null);
